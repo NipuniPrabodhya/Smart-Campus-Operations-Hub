@@ -31,3 +31,7 @@ backend/uploads/*
 # Logs
 *.log
 *.txt
+
+.env
+.env.*
+!.env.example
