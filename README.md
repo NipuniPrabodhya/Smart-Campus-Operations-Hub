@@ -150,12 +150,12 @@ This module provides campus users with access to available resources and enables
 
 | User Management | Facilities & Assets Management |
 |:---:|:---:|
-| ![User Management](screenshots/user-management.png) | ![Asset Management](screenshots/asset-management.png) |
+| ![User Management](screenshots/User Management.png) | ![Asset Management](screenshots/Asset Management.png) |
 
 
 | Login Page | Admin Dashboard |
 |:---:|:---:|
-| ![Login Page](screenshots/login-page.png) | ![Admin Dashboard](screenshots/admin-dashboard.png) |
+| ![Login Page](screenshots/Login Page.png) | ![Admin Dashboard](screenshots/Admin Dashboard.png) |
 
 
 ## Project Structure
