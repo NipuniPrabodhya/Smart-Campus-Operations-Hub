@@ -146,16 +146,28 @@ My primary responsibility in this group project was the development of the **Fac
 This module provides campus users with access to available resources and enables administrators to maintain facility information through a centralized interface.
 
 
+
 ## Application Screenshots
 
-| User Management | Facilities & Assets Management |
-|:---:|:---:|
-| ![User Management](screenshots/User%20Management.png) | ![Asset Management](screenshots/Asset%20Management.png) |
+### User Management
+Manage user profiles, roles, and account information.
 
+![User Management](screenshots/User%20Management.png)
 
-| Login Page | Admin Dashboard |
-|:---:|:---:|
-| ![Login Page](screenshots/Login%20Page.png) | ![Admin Dashboard](screenshots/Admin%20Dashboard.png) |
+### Facilities & Assets Management
+Centralized facility catalogue with resource management, advanced search, and filtering.
+
+![Asset Management](screenshots/Asset%20Management.png)
+
+### Login Page
+Secure authentication interface with email/password and Google OAuth 2.0 support.
+
+![Login Page](screenshots/Login%20Page.png)
+
+### Admin Dashboard
+Centralized overview of campus operations, resource bookings, and maintenance requests.
+
+![Admin Dashboard](screenshots/Admin%20Dashboard.png)
 
 
 ## Project Structure
